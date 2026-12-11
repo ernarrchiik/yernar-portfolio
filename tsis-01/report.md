@@ -111,7 +111,7 @@ is optional: a question you asked me, and the answer, if any.
 | CP2 Design | 2026-12-11 | 7e6ebbe3d0e2bf3023825f6ed7f97ebf8e14f04c | | Added the desktop and mobile wireframes and the diagram files. |
 | CP3 Prototype | 2026-12-11 | 562e82e08acfe8bbb78c49387e8e4de4455e573e | | Added the prototype documentation after saving the first AI-generated version in a separate commit. |
 | CP4 Quality | 2026-12-11 | f9abf419d249e618b6b8211dd3b39f158c6625e8 | | Recorded the quality checkpoint for the portfolio. |
-| CP5 Launch | | | | |
+| CP5 Launch | 2026-12-11 | 63254fa99b5862100a37656d89cd005b0f499863 | | Recorded the deployment checks, added desktop and mobile launch screenshots and three language screenshots, and completed the AI evidence and report. |
 
 ---
 
@@ -412,8 +412,8 @@ At least 3 `accepted`, 1 `corrected` (accepted after you fixed it) and 1 `reject
 | | |
 | --- | --- |
 | Public URL (https://…) | https://yernar-portfolio.fwh.is/?i=1 |
-| Final commit | Pending final commit |
-| Release tag | Pending creation of `tsis-01-release` |
+| Final commit | `63254fa99b5862100a37656d89cd005b0f499863` |
+| Release tag | `tsis-01-release` |
 | Launch date | 2026-12-11 |
 | Hosting limitations | The website opened in my browser. An independent cloud-browser check received HTTP 403. |
 | Known limitations | The portfolio is a static site. GitHub is the contact method, and Campus Reading Shelf is presented as a project in progress. |
