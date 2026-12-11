@@ -1,0 +1,12 @@
+sequenceDiagram
+    actor V as Visitor
+    participant P as Portfolio page
+    participant J as Language script
+    participant T as Translation dictionary
+
+    V->>P: Select a language
+    P->>J: Pass the selected language
+    J->>T: Read translations for kk, ru, or en
+    T-->>J: Return translated text
+    J->>P: Update text, page title, and HTML lang
+    P-->>V: Display the translation on the same page

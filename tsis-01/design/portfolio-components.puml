@@ -1,0 +1,11 @@
+@startuml
+component "index.html\nPage structure and navigation" as Page
+component "style.css\nLayout and responsive styling" as Styles
+component "app.js\nLanguage switching" as App
+component "translations.js\nKazakh, Russian, and English text" as Translations
+
+Page --> Styles : loads
+Page --> App : loads
+App --> Translations : reads
+App --> Page : updates text and metadata
+@enduml
