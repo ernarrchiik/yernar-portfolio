@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berenbay Yernar — Personal Portfolio</title>
+  <meta id="meta-description" name="description"
+        content="Personal portfolio of Berenbay Yernar, an Information Systems student at KBTU SITE: education, projects, interests, and contact."
+        data-i18n-content="meta.description">
+  <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" data-i18n="hero.name">Berenbay Yernar</a>
+
+      <nav aria-label="Main navigation" data-i18n-aria-label="nav.label">
+        <ul class="nav-list">
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Interests</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
+        <button type="button" class="lang-btn" data-lang="kk" lang="kk" aria-label="Қазақша" aria-pressed="false">ҚАЗ</button>
+        <button type="button" class="lang-btn" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">РУС</button>
+        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <p id="lang-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Personal portfolio</p>
+        <h1 id="hero-title" data-i18n="hero.name">Berenbay Yernar</h1>
+        <p class="hero__role" data-i18n="hero.role">Information Systems student, KBTU SITE</p>
+        <p class="hero__summary" data-i18n="hero.summary">I study Information Systems at KBTU SITE, I am building a Flutter book catalogue, and my goal is to start a business.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" data-i18n="nav.about">About</h2>
+        <p data-i18n="about.p1">I am Berenbay Yernar, an Information Systems student at KBTU SITE. I am interested in Computer Networks and Linear Algebra, and I am building Campus Reading Shelf, a Flutter book catalogue.</p>
+        <p data-i18n="about.p2">One of my goals is to start a business.</p>
+      </div>
+    </section>
+
+    <section id="education" class="section section--alt" aria-labelledby="education-title">
+      <div class="container">
+        <h2 id="education-title" data-i18n="nav.education">Education</h2>
+        <ul class="card-list">
+          <li class="card">
+            <h3>KBTU SITE</h3>
+            <p class="meta">
+              <span data-i18n="education.current.detail">Information Systems student</span>
+              <span class="badge" data-i18n="education.current.badge">Current</span>
+            </p>
+          </li>
+          <li class="card">
+            <h3>Kyrgyzsay Secondary School</h3>
+            <p class="meta" data-i18n="education.previous.detail">Previous school</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" data-i18n="nav.projects">Projects</h2>
+        <article class="card project">
+          <h3>Campus Reading Shelf</h3>
+          <p class="meta">
+            <span class="badge badge--outline">Flutter</span>
+            <span class="badge" data-i18n="project.status">In progress</span>
+          </p>
+          <p data-i18n="project.desc">A book catalogue built with Flutter. The project is still in progress.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interests" class="section section--alt" aria-labelledby="interests-title">
+      <div class="container">
+        <h2 id="interests-title" data-i18n="nav.interests">Interests</h2>
+        <p data-i18n="interests.intro">Things I study, play, and aim for.</p>
+        <ul class="interest-grid">
+          <li class="card" data-i18n="interest.networks">Computer Networks</li>
+          <li class="card" data-i18n="interest.algebra">Linear Algebra</li>
+          <li class="card">Counter-Strike 2</li>
+          <li class="card" data-i18n="interest.business">Goal: starting a business</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" data-i18n="nav.contact">Contact</h2>
+        <p data-i18n="contact.intro">My GitHub profile is the place to find my work and get in touch.</p>
+        <p class="contact-link">
+          <span data-i18n="contact.github">GitHub profile</span>:
+          <a href="https://github.com/ernarrchiik" rel="noopener noreferrer">github.com/ernarrchiik</a>
+        </p>
+        <div class="privacy">
+          <h3 data-i18n="privacy.title">Privacy</h3>
+          <p data-i18n="privacy.text">This page does not collect personal data and has no forms or tracking scripts. Your language choice is stored in your browser only for the current visit. Grades, student IDs, phone numbers, addresses, and personal documents are not published here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2026 Berenbay Yernar. Plain HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
