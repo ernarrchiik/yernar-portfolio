@@ -1,0 +1,30 @@
+@startsalt
+{
+  Berenbay Yernar
+  { [KK] | [RU] | [EN] }
+  { About | Education | Projects }
+  { Interests | Contact }
+  {+
+    About
+    Short introduction
+  }
+  {+
+    Education
+    University and previous school
+  }
+  {+
+    Projects
+    Campus Reading Shelf
+    Flutter — In progress
+  }
+  {+
+    Interests
+    Courses, CS2, and career goal
+  }
+  {+
+    Contact
+    GitHub link
+    Privacy statement
+  }
+}
+@endsalt
